@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NOVA</string>
+    <string name="tile_nova_voice">NOVA Voice</string>
+    <string name="notification_channel_reminders_name">NOVA Reminders</string>
+    <string name="notification_channel_reminders_desc">Scheduled notifications and reminders created by NOVA AI</string>
+    <string name="cd_nova_logo">NOVA logo</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_new_chat">Start a new chat</string>
+    <string name="cd_attach_file">Attach image or file</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop response</string>
+    <string name="cd_voice_chat">Start voice assistant</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_copy_text">Copy message</string>
+    <string name="cd_speak_text">Read message aloud</string>
+    <string name="cd_save_memory">Save to memory</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_remove_attachment">Remove attachment</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="error_empty_response">NOVA received an empty response. Please try again.</string>
+    <string name="error_timeout">Request timed out. Please check your connection and try again.</string>
+    <string name="error_mic_permission">Microphone permission is required for voice chat.</string>
+    <string name="error_notification_permission">Notification permission is needed to deliver reminders.</string>
+</resources>

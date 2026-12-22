@@ -1,0 +1,6 @@
+{
+  "name": "NOVA",
+  "description": "AI Assistant with natural chat, memory, voice chat, web search, image and file understanding, Quick Settings voice launch, phone settings control, and scheduled reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
